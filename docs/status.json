@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-02T06:33:13Z",
+ "ran_at": "2026-12-04T06:57:18Z",
  "sources": {
   "woot": {
    "ok": false,
@@ -12,15 +12,15 @@
   },
   "ebay": {
    "ok": true,
-   "cards": 33
+   "cards": 30
   }
  },
  "pictures": {
   "reader": true,
-  "read": 96,
-  "kept": 133,
+  "read": 66,
+  "kept": 130,
   "dropped": 0
  },
- "total": 133,
+ "total": 130,
  "published": true
 }
