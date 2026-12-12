@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-09T23:53:28Z",
+ "ran_at": "2026-12-12T02:09:45Z",
  "sources": {
   "woot": {
    "ok": false,
@@ -17,7 +17,7 @@
  },
  "pictures": {
   "reader": true,
-  "read": 65,
+  "read": 55,
   "kept": 123,
   "dropped": 0
  },
