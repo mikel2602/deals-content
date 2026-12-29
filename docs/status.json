@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-27T15:51:36Z",
+ "ran_at": "2026-12-29T16:57:24Z",
  "sources": {
   "woot": {
    "ok": false,
@@ -7,20 +7,21 @@
    "kept": 0
   },
   "walmart": {
-   "ok": true,
-   "cards": 100
+   "ok": false,
+   "error": "only 0 cards",
+   "kept": 100
   },
   "ebay": {
    "ok": true,
-   "cards": 28
+   "cards": 31
   }
  },
  "pictures": {
   "reader": true,
-  "read": 62,
-  "kept": 127,
-  "dropped": 1
+  "read": 31,
+  "kept": 131,
+  "dropped": 0
  },
- "total": 128,
+ "total": 131,
  "published": true
 }
